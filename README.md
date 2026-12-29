@@ -1,5 +1,12 @@
 mealie-webhook-handler
 ===
+
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+    <br />
+</p>
+
+[![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/mealie-webhook-handler?label=version)](https://github.com/timo-reymann/mealie-webhook-handler/releases)
 [![Docker Pulls](https://img.shields.io/docker/pulls/timoreymann/mealie-webhook-handler?style=flat)](https://hub.docker.com/r/timoreymann/mealie-webhook-handler)
 [![GitHub all releases download count](https://img.shields.io/github/downloads/timo-reymann/mealie-webhook-handler/total)](https://github.com/timo-reymann/mealie-webhook-handler/releases)
@@ -11,40 +18,13 @@ mealie-webhook-handler
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_mealie-webhook-handler&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_mealie-webhook-handler)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_mealie-webhook-handler&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_mealie-webhook-handler)
 
-<p align="center">
-	<img width="300" src="./.github/images/logo.png">
-    <br />
-    Webhook handler for recipes hosted on a mealie.io instance
-</p>
+Webhook handler for recipes hosted on a mealie.io instance
 
-## Features
+## Background
 
-<!-- List features as bullet points -->
+<!-- Add bit of context why the project has been created -->
 
-- Customizable templates
-- Generic output support
-
-## **Purpose**
-
-This small service bridges [Mealie](https://mealie.io/) (self-hosted recipe manager) with external systems by:
-
-1. **Listening for webhooks** triggered by the user in the UI.
-2. **Rendering recipes** using customizable Go templates (e.g., for [Chowdown](https://chowdown.io/)).
-3. **Pushing output** to destinations like GitHub repos (via PR)
-
-**Key Use Case**:
-Automate syncing Mealie recipes to a Chowdown-compatible GitHub repo (or other targets) with minimal manual effort.
-
-## Want to contribute a new output?
-
-Right now the only supported output is GitHub via PR. If you have any other destinations feel free to either create an
-issue or contribute directly:
-
-1. Fork this repository
-2. Add a new output in `outputs/<your name>/main.go` (see `github_pr` for reference)
-3. Create a PR
-
-## Installation
+## Install
 
 It's recommended to install it next to your mealie instance using docker-compose.
 
@@ -145,9 +125,32 @@ the [playground](https://timo-reymann.github.io/mealie-webhook-handler/playgroun
 Simply put your template in, pick one of the predefined webhook payloads or paste a custom one and get immediate
 feedback.
 
-## Motivation
+## Features
 
-<!-- Add bit of context why the project has been created -->
+<!-- List features as bullet points -->
+
+- Customizable templates
+- Generic output support
+
+## **Purpose**
+
+This small service bridges [Mealie](https://mealie.io/) (self-hosted recipe manager) with external systems by:
+
+1. **Listening for webhooks** triggered by the user in the UI.
+2. **Rendering recipes** using customizable Go templates (e.g., for [Chowdown](https://chowdown.io/)).
+3. **Pushing output** to destinations like GitHub repos (via PR)
+
+**Key Use Case**:
+Automate syncing Mealie recipes to a Chowdown-compatible GitHub repo (or other targets) with minimal manual effort.
+
+## Want to contribute a new output?
+
+Right now the only supported output is GitHub via PR. If you have any other destinations feel free to either create an
+issue or contribute directly:
+
+1. Fork this repository
+2. Add a new output in `outputs/<your name>/main.go` (see `github_pr` for reference)
+3. Create a PR
 
 ## Contributing
 
@@ -186,3 +189,7 @@ make test-coverage-report
 ```sh
 make build
 ```
+
+## License
+
+This project is licensed under the terms of the [LICENSE](./LICENSE) file.
