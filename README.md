@@ -1,5 +1,11 @@
 mealie-webhook-handler
 ===
+
+<p align="center">
+	<img width="300" src="./.github/images/logo.png">
+    <br />
+</p>
+
 [![Standard Readme Style](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 [![GitHub Release](https://img.shields.io/github/v/tag/timo-reymann/mealie-webhook-handler?label=version)](https://github.com/timo-reymann/mealie-webhook-handler/releases)
 [![Docker Pulls](https://img.shields.io/docker/pulls/timoreymann/mealie-webhook-handler?style=flat)](https://hub.docker.com/r/timoreymann/mealie-webhook-handler)
@@ -13,8 +19,6 @@ mealie-webhook-handler
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_mealie-webhook-handler&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_mealie-webhook-handler)
 
 <p align="center">
-	<img width="300" src="./.github/images/logo.png">
-    <br />
     Webhook handler for recipes hosted on a mealie.io instance
 </p>
 
