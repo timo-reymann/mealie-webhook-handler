@@ -18,9 +18,7 @@ mealie-webhook-handler
 [![Maintainability Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_mealie-webhook-handler&metric=sqale_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_mealie-webhook-handler)
 [![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=timo-reymann_mealie-webhook-handler&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=timo-reymann_mealie-webhook-handler)
 
-<p align="center">
-    Webhook handler for recipes hosted on a mealie.io instance
-</p>
+Webhook handler for recipes hosted on a mealie.io instance
 
 ## Background
 
